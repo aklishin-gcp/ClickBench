@@ -1,5 +1,6 @@
 {
         "version":       "23.7.5.30(no sparse)",
+    "hardware": "cpu",
         "result":
         [
 [0.063, 0.011, 0.010, 0.085, 0.011],

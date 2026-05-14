@@ -1,6 +1,7 @@
 
 {
     "machine":       "AMD EPYC 7702",
+    "hardware": "cpu",
     "comment":  "AMD EPYC 7702, 256 cores, 512 GiB, NVMe SSD",
     "time":         "2020-04-09 00:00:00",
     "tags": ["server", "amd"],

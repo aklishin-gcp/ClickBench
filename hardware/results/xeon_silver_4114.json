@@ -1,6 +1,7 @@
 
 {
     "machine":       "Xeon Silver 4114",
+    "hardware": "cpu",
     "comment":       "Xeon Silver 4114, 256 Gb RAM, SSD RAID1",
     "time":         "2020-04-23 00:00:00",
     "tags": ["server", "intel"],

@@ -1,6 +1,7 @@
 
 {
     "machine":       "Intel NUC",
+    "hardware": "cpu",
     "comment":  "Intel NUC, 4 cores (Intel i7-6770HQ), 32 GiB RAM, 1 TB NVMe SSD",
     "time":         "2020-04-15 00:00:00",
     "tags": ["desktop", "intel"],

@@ -1,6 +1,7 @@
 
 {
     "machine":       "AWS im4gn.16xlarge",
+    "hardware": "cpu",
     "comment":  "AWS im4gn.16xlarge Neoverse-N1 4x7,500 NVMe SSD",
     "time":         "2022-01-04 01:04:37",
     "tags": ["cloud", "aws", "arm"],

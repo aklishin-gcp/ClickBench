@@ -1,5 +1,6 @@
 {
     "machine":       "2x Intel Xeon Gold 5420+, 28vCPU, 128 GiB",
+    "hardware": "cpu",
     "comment":       "2x Intel Xeon Gold 5420+, 28vCPU, 128 GiB",
     "time":         "2025-05-28 00:00:00",
     "tags": ["server", "intel"],

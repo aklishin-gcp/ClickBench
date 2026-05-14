@@ -1,5 +1,6 @@
 {
     "machine":       "Lichee Pi 3A",
+    "hardware": "cpu",
     "comment":       "Lichee Pi 3A (8 CPU RISC-V @1.6 Ghz, 16 GiB RAM)",
     "time":          "2025-10-29 00:00:00",
     "tags": ["risc-v"],

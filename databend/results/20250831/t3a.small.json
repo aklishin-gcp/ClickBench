@@ -4,6 +4,7 @@
     "machine": "t3a.small",
     "cluster_size": 1,
     "proprietary": "no",
+    "hardware": "cpu",
     "tuned": "no",
     "tags": ["Rust", "column-oriented", "ClickHouse derivative", "historical"],
     "load_time": 1728,

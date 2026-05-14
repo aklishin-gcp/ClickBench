@@ -1,6 +1,7 @@
 
 {
     "machine":       "Dell R660",
+    "hardware": "cpu",
     "comment":       "Dell R660, 1TB DRAM",
     "time":         "2024-07-24 00:00:00",
     "tags": ["server"],

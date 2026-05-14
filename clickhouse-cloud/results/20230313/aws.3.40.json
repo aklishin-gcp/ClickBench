@@ -3,6 +3,7 @@
     "date": "2023-03-13",
     "machine": "40GiB",
     "cluster_size": 3,
+    "hardware": "cpu",
     "comment": "",
     "tags": [
         "C++",

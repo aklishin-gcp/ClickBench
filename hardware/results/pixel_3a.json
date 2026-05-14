@@ -1,6 +1,7 @@
 
 {
     "machine": "Google Pixel 3a",
+    "hardware": "cpu",
     "comment": "Google Pixel 3a, 8 cores, 4 GB RAM, Qualcomm Snapdragon 670",
     "time": "2020-07-15 00:00:00",
     "tags": ["phone", "arm"],

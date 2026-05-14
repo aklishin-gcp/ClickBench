@@ -1,6 +1,7 @@
 
 {
     "machine":       "UpCloud 4CPU AMD EPYC",
+    "hardware": "cpu",
     "comment":  "UpCloud 4CPU, AMD EPYC 7542 32-Core Processor, 64 GiB RAM",
     "time":         "2024-12-17 00:00:00",
     "tags": ["cloud", "amd"],

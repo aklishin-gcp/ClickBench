@@ -1,6 +1,7 @@
 
 {
     "machine":       "Huawei Cloud c6.xlarge.4, 4vCPUs, 16 GiB",
+    "hardware": "cpu",
     "comment":  "Huawei Cloud c6.xlarge.4, Xeon Gold 6266C, 3GHz, 4vCPU, 16GiB RAM, vda1 40GB",
     "time":         "2021-12-23 00:00:00",
     "tags": ["cloud", "intel"],

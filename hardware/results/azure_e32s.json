@@ -1,6 +1,7 @@
 
 {
     "machine":       "Azure E32s v3",
+    "hardware": "cpu",
     "comment":       "Azure E32s v3 32 256 GiB 512 GiB",
     "time":         "2020-03-23 00:00:00",
     "tags": ["cloud", "azure"],

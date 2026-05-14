@@ -1,6 +1,7 @@
 
 {
     "machine":       "Yandex Cloud 8vCPU",
+    "hardware": "cpu",
     "comment":  "Yandex Cloud Broadwell, 8 vCPU (4 threads), 64 GB RAM, 500 GB SSD",
     "time":         "2021-02-05 00:00:00",
     "tags": ["cloud", "yandex", "intel"],

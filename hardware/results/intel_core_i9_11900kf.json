@@ -1,6 +1,7 @@
 
 {
     "machine":       "Intel(R) 11th Gen Core i9-11900KF",
+    "hardware": "cpu",
     "comment":  "Intel(R) 11th Gen Core i9-11900KF, 64 GB RAM, 1 TB SSD",
     "time":         "2022-03-27 04:04:00",
     "tags": ["server", "intel"],

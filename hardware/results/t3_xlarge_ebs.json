@@ -1,5 +1,6 @@
 {
     "machine":       "t3.xlarge, EBS",
+    "hardware": "cpu",
     "comment":  "t3.xlarge, EBS 1 TiB gp2, 3000 IOPS",
     "time":         "2021-11-08 00:00:00",
     "tags": ["cloud", "aws", "intel"],

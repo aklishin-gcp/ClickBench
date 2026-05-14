@@ -1,6 +1,7 @@
 
 {
     "machine":       "MacBook Pro 2018",
+    "hardware": "cpu",
     "comment":       "MacBook Pro 2018, 2.7 GHz Quad-Core Intel Core i7, 16 GiB RAM, 1TB SSD",
     "time":         "2020-04-04 00:00:00",
     "tags": ["laptop", "intel", "apple"],

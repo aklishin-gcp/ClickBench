@@ -1,6 +1,7 @@
 
 {
     "machine":       "GCP c2-standard-30",
+    "hardware": "cpu",
     "comment":  "GCP c2-standard-30, 128 GiB RAM",
     "time":         "2021-11-25 00:00:00",
     "tags": ["cloud", "gcp"],

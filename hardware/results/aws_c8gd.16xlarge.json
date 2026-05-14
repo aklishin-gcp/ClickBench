@@ -1,5 +1,6 @@
 {
   "machine": "AWS c8gd.16xlarge (Graviton4)",
+    "hardware": "cpu",
   "comment": "AWS c8gd.16xlarge (Graviton4), 64 vCPU, 128 GiB RAM, NVMe local storage",
   "time": "2026-03-28",
   "tags": [

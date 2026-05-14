@@ -1,6 +1,7 @@
 
 {
     "machine":       "DigitalOcean CPU-opt 4",
+    "hardware": "cpu",
     "comment":  "DigitalOcean CPU-Optimized 4CPU/8GB RAM Intel(R) Xeon(R) Gold 6140",
     "time":         "2020-11-14 00:00:00",
     "tags": ["cloud", "do", "intel"],

@@ -1,5 +1,6 @@
 {
     "machine":       "DigitalOcean General 40",
+    "hardware": "cpu",
     "comment":  "DigitalOcean, 40 CPUs, 64 GB RAM, 1 TB SSD, General Purpose, San Francisco, Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz",
     "time":         "2020-12-13 00:00:00",
     "tags": ["cloud", "do", "intel"],

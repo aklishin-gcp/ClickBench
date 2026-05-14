@@ -3,6 +3,7 @@
     "date": "2024-02-07",
     "machine": "c6a.metal",
     "cluster_size": 1,
+    "hardware": "cpu",
     "comment": "",
     "tags": [
         "C++",

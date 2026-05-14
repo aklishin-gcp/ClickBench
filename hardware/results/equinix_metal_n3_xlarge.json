@@ -1,6 +1,7 @@
 
 {
     "machine":       "Equinix metal n3.xlarge.x84",
+    "hardware": "cpu",
     "comment":      "Equinix metal n3.xlarge.x84 503 Gib local NVMe ",
     "time":         "2022-07-12 10:25:52",
     "tags": ["server"],

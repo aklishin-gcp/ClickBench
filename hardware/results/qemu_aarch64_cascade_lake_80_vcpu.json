@@ -1,6 +1,7 @@
 
 {
     "machine":       "Intel 80vCPU, QEMU, AArch64",
+    "hardware": "cpu",
     "comment":  "Intel Cascade Lake 80vCPU running AArch64 ClickHouse under qemu-aarch64 version 4.2.1 (userspace emulation)",
     "time":         "2021-04-05 00:00:00",
     "tags": ["cloud", "intel", "arm", "qemu"],

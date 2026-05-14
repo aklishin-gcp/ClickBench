@@ -1,5 +1,6 @@
 {
     "machine":       "AMD EPYC 7502P nVME",
+    "hardware": "cpu",
     "comment":       "AMD EPYC 7502P / 128G DDR4 / 2NVME SAMSUNG MZQLB960HAJR",
     "time":         "2020-03-05 00:00:00",
     "tags": ["server", "amd"],

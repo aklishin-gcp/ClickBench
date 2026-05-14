@@ -1,6 +1,7 @@
 
 {
     "machine":       "AWS m7n.16xlarge",
+    "hardware": "cpu",
     "comment":  "AWS m7n.16xlarge 64 vCPU, 512 GiB RAM, EBS",
     "time":         "2025-03-29 00:00:00",
     "tags": ["cloud", "aws"],

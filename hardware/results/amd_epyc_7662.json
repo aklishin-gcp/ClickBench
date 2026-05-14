@@ -1,6 +1,7 @@
 
 {
     "machine":       "AMD EPYC 7662",
+    "hardware": "cpu",
     "comment":  "AMD EPYC 7662 64-Core Processor",
     "time":         "2022-01-26 11:28:55",
     "tags": ["server", "amd"],

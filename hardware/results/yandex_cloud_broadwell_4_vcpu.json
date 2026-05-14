@@ -1,6 +1,7 @@
 
 {
     "machine":       "Yandex Cloud s1.small",
+    "hardware": "cpu",
     "comment":  "Yandex Cloud Broadwell, 4 vCPU (2 threads), 16 GB RAM, 30 GB SSD",
     "time":         "2020-01-14 00:00:00",
     "tags": ["cloud", "yandex", "intel"],

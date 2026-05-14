@@ -1,6 +1,7 @@
 
 {
     "machine":       "AWS m6g.16xlarge (Graviton 2)",
+    "hardware": "cpu",
     "comment":  "AWS m6g.16xlarge (Graviton 2) 64 vCPU, 256 GiB RAM, EBS",
     "time":         "2020-02-13 00:00:00",
     "tags": ["cloud", "aws", "arm"],

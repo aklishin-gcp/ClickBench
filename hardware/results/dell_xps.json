@@ -1,6 +1,7 @@
 
 {
     "machine": "Dell XPS 15",
+    "hardware": "cpu",
     "comment": "Dell XPS 15, 6 cores, 32 GB RAM, i7-8750H CPU @ 2.20GHz",
     "time": "2020-07-15 00:00:00",
     "tags": ["laptop", "intel"],

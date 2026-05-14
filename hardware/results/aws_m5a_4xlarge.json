@@ -1,6 +1,7 @@
 
 {
     "machine":       "AWS m5a.4xlarge",
+    "hardware": "cpu",
     "comment":  "AWS m5a.4xlarge 16 vCPU, 512 GiB RAM, EBS GP3",
     "time":         "2020-08-13 00:00:00",
     "tags": ["cloud", "aws", "amd"],

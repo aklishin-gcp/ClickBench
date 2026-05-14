@@ -1,5 +1,6 @@
 {
         "version":       "24.8.2.3",
+    "hardware": "cpu",
 	"actual_version": "24.8.2.3",
         "result":
         [

@@ -1,5 +1,6 @@
 {
     "machine": "AWS r7i.24xlarge",
+    "hardware": "cpu",
     "comment": "",
     "time": "2024-05-21 00:00:00",
     "tags": ["aws", "96vCPU"],

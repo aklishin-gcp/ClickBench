@@ -1,6 +1,7 @@
 
 {
     "machine":       "Rock Pi 4, 4GiB, NVMe",
+    "hardware": "cpu",
     "comment":  "Rock Pi 4, 4GiB C, NVMe",
     "time":         "2021-12-23 00:00:00",
     "tags": ["desktop", "arm"],

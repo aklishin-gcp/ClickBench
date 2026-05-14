@@ -1,6 +1,7 @@
 
 {
     "machine":       "Intel Xeon E5-2680",
+    "hardware": "cpu",
     "comment":  "Intel Xeon E5-2680 56 vCPU (28 cores) 68GiB RAM",
     "time":         "2022-10-21 00:00:00",
     "tags": ["server", "intel"],

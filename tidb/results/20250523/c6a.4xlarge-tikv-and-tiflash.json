@@ -3,6 +3,7 @@
     "date": "2025-05-23",
     "machine": "c6a.4xlarge",
     "cluster_size": 1,
+    "hardware": "cpu",
     "comment": "All components use v8.5.1. data_size break down: 61598458152 (TiKV) + 86270297117 (TiFlash) = 147868755269",
     "tags": [
         "C++",

@@ -1,5 +1,6 @@
 {
     "machine":       "AWS r7i.8xlarge",
+    "hardware": "cpu",
     "comment":       "AWS r7i.8xlarge",
     "time":          "2024-02-12 00:00:00",
     "tags": ["cloud", "aws", "intel"],

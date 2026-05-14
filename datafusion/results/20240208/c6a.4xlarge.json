@@ -3,6 +3,7 @@
     "date": "2024-02-08",
     "machine": "c6a.4xlarge",
     "cluster_size": 1,
+    "hardware": "cpu",
     "tuned": "no",
     "comment": "v47.0.0 (e44330)",
     "tags": [

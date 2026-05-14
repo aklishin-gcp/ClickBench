@@ -1,5 +1,6 @@
 {
     "machine":       "ThinkPad X1 Carbon R9",
+    "hardware": "cpu",
     "comment":       "ThinkPad X1 Carbon R9, Intel(R) 11th Gen Core i7-1165G7, 32 GiB, 1TB SSD",
     "time":          "2022-07-07 04:04:00",
     "tags": ["server", "intel"],

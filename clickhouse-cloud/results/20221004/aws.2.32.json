@@ -3,6 +3,7 @@
     "date": "2022-10-04",
     "machine": "32GiB",
     "cluster_size": 2,
+    "hardware": "cpu",
     "comment": "",
     "tags": [
         "C++",

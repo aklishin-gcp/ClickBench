@@ -3,6 +3,7 @@
     "date": "2023-09-19",
     "machine": "c6a.4xlarge",
     "cluster_size": 1,
+    "hardware": "cpu",
     "comment": "",
     "tags": [
         "PostgreSQL compatible",

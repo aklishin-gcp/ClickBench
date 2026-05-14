@@ -1,6 +1,7 @@
 
 {
     "machine":      "RISC-V SiFive U74 (RVspace VisionFive 2)",
+    "hardware": "cpu",
     "comment":      "RISC-V SiFive U74 Quad-Core 64-bit RV64GC ISA SoC with 2MB L2 cache @ 1.5GHz, 8GB RAM, Samsung 980 1Tb NVMe SSD",
     "time":         "2023-01-28 00:00:00",
     "tags":         ["desktop", "risc-v"],

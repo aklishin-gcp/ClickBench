@@ -1,5 +1,6 @@
 {
     "machine":  "MacBook Pro M1, 14\", 2021",
+    "hardware": "cpu",
     "comment":  "MacBook Pro M1, 14\", 10 core, 32GB",
     "time":     "2022-08-18 00:00:00",
     "tags": ["laptop", "arm", "apple"],

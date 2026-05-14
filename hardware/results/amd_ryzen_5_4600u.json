@@ -1,5 +1,6 @@
 {
     "machine":       "AMD Ryzen 5 4600U",
+    "hardware": "cpu",
     "comment":       "AMD Ryzen 5 4600U 12 vCPU, 16 GiB RAM, SSD",
     "time":          "2022-10-03 00:00:00",
     "tags": ["desktop", "amd"],

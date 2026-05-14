@@ -1,5 +1,6 @@
 {
     "machine":       "Selectel Cloud 'fast disk'",
+    "hardware": "cpu",
     "comment":       "Selectel Cloud, 16 vCPU, 32 GB RAM, 'fast disk'",
     "time":         "2020-01-26 00:00:00",
     "tags": ["cloud", "selectel"],

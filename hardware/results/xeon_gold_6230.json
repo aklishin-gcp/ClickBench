@@ -1,6 +1,7 @@
 
 {
     "machine":       "Xeon Gold 6230",
+    "hardware": "cpu",
     "comment":      "Xeon Gold 6230, 2 sockets, 40 threads",
     "time":         "2020-01-01 00:00:00",
     "tags": ["server", "intel"],

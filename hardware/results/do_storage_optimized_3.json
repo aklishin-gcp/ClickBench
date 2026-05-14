@@ -1,5 +1,6 @@
 {
     "machine":       "DigitalOcean Storage-opt 24",
+    "hardware": "cpu",
     "comment":  "DigitalOcean, 24 CPUs, 192 GB RAM, 3.52 TB NVM SSD, Storage Intensive, Frankfurt, Intel(R) Xeon(R) Gold 6140 CPU @ 2.30GHz",
     "time":         "2020-12-13 00:00:00",
     "tags": ["cloud", "do", "intel"],

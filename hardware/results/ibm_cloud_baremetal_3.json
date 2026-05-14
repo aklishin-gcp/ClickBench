@@ -1,5 +1,6 @@
 {
     "machine":       "AMD EPYC 7642, 7.2 TB NVM",
+    "hardware": "cpu",
     "comment":  "2x AMD EPYC 7642 - 512 GB RAM - 7.2 TB NVM",
     "time":         "2021-01-13 00:00:00",
     "tags": ["server", "ibm", "amd"],

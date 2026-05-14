@@ -1,6 +1,7 @@
 
 {
     "machine":       "Huawei TaiShan (2)",
+    "hardware": "cpu",
     "comment":  "Huawei TaiShan 2280 (AArch64) 2280 (2x64 cores, SSD)",
     "time":         "2020-11-03 00:00:00",
     "tags": ["server", "arm"],

@@ -1,6 +1,7 @@
 
 {
     "machine":       "Xeon 2176G",
+    "hardware": "cpu",
     "comment":      "Xeon 2176G, 64GB RAM, 2xSSD 960GB (SAMSUNG MZQLB960HAJR-00007), ZFS RAID-1",
     "time":         "2020-01-14 00:00:00",
     "tags": ["server", "intel"],

@@ -1,3 +1,4 @@
 {
     "error": "https://github.com/ClickHouse/ClickBench/issues/891"
+    "hardware": "cpu",
 }

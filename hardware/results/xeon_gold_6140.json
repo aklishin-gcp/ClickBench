@@ -1,6 +1,7 @@
 
 {
     "machine":       "Xeon Gold 6140",
+    "hardware": "cpu",
     "comment":  "Xeon Gold 6140, 1 socket, 32 threads, 64 GB RAM, vda",
     "time":         "2021-08-24 00:00:00",
     "tags": ["server", "intel"],

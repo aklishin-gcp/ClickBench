@@ -1,6 +1,7 @@
 
 {
     "machine":       "MacBook Pro 2014",
+    "hardware": "cpu",
     "comment":       "MacBook Pro 2014, 2.5 GHz Quad-Core Intel Core i7, 16 GiB RAM",
     "time":         "2020-04-04 00:00:00",
     "tags": ["laptop", "intel", "apple"],

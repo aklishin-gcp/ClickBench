@@ -1,5 +1,6 @@
 {
     "machine":       "Hetzner CCX32",
+    "hardware": "cpu",
     "comment":  "Hetzner CCX32 (AMD EPYC 7003, 8 cores, 32 GiB RAM, NVMe)",
     "time":         "2021-11-17 00:00:00",
     "tags": ["server", "hetzner", "amd"],

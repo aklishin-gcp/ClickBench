@@ -3,6 +3,7 @@
     "date": "2023-04-23",
     "machine": "c5n.4xlarge",
     "cluster_size": 1,
+    "hardware": "cpu",
     "tuned": "no",
     "comment": "",
     "tags": [

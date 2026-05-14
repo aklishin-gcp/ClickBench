@@ -1,5 +1,6 @@
 {
         "version":       "25.2.1.3085",
+    "hardware": "cpu",
 	"actual_version": "25.2.1.3085",
         "result":
         [

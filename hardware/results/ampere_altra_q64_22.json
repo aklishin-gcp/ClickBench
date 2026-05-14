@@ -1,6 +1,7 @@
 
 {
     "machine":  "Ampere Altra Q64-22, 8 memory channels, DDR4-2933, NVMe SSD",
+    "hardware": "cpu",
     "comment":  "Ampere Altra Q64-22 (64 cores, Neoverse-N1, 2.2 GHz), 8 memory channels, DDR4-2933, NVMe SSD PCIe Gen4 x4 WD SN850",
     "time":     "2024-05-08 00:00:00",
     "tags": ["server", "arm"],

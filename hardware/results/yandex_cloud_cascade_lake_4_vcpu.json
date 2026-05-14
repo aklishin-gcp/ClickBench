@@ -1,6 +1,7 @@
 
 {
     "machine":       "Yandex Cloud s2.small",
+    "hardware": "cpu",
     "comment":  "Yandex Cloud Cascade Lake, 4 vCPU (2 threads), 16 GB RAM, 30 GB SSD",
     "time":         "2020-01-13 00:00:00",
     "tags": ["cloud", "yandex", "intel"],

@@ -1,6 +1,7 @@
 
 {
     "machine":       "AWS c7a.metal-48xl, 500 GB EBS",
+    "hardware": "cpu",
     "comment":  "",
     "time":         "2023-12-09 00:00:00",
     "tags": ["cloud", "aws", "amd"],

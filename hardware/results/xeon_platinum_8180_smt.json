@@ -1,6 +1,7 @@
 
 {
     "machine":  "Intel Xeon Platinum 8180M @ 2.5 GHz",
+    "hardware": "cpu",
     "comment":  "Intel Xeon Platinum 8180M @ 2.5 GHz, 224 cores (w/ SMT), 256 GB DRAM, 1.5 TB SSD",
     "time":     "2025-05-19 00:00:00",
     "tags": ["server", "intel"],

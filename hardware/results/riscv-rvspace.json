@@ -1,6 +1,7 @@
 
 {
     "machine":      "RISC-V SiFive U74 (RVspace VisionFive)",
+    "hardware": "cpu",
     "comment":      "RISC-V SiFive U74 Dual-Core 64-bit RV64GC ISA SoC with 2MB L2 cache @ 1.0GHz, Samsung EVO Plus microSDXC 64 GB",
     "time":         "2022-08-18 00:00:00",
     "tags":         ["desktop", "risc-v"],

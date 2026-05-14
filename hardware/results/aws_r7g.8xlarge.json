@@ -1,5 +1,6 @@
 {
     "machine":       "AWS r7g.8xlarge (Graviton 3)",
+    "hardware": "cpu",
     "comment":       "AWS r7g.8xlarge (Graviton 3)",
     "time":          "2024-02-12 00:00:00",
     "tags": ["cloud", "aws", "arm"],

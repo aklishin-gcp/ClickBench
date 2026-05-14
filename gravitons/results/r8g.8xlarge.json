@@ -1,5 +1,6 @@
 {
     "machine": "AWS r8g.8xlarge",
+    "hardware": "cpu",
     "comment": "",
     "time": "2024-05-21 00:00:00",
     "tags": ["aws", "32vCPU"],

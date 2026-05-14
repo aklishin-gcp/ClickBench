@@ -1,6 +1,7 @@
 
 {
     "machine":       "SSDNodes G6",
+    "hardware": "cpu",
     "comment":  "G6 Performance+ 48GB RAM, 720GB NVMe, 12x Intel Silver vCPU, KVM",
     "time":         "2021-12-27 00:00:00",
     "tags": ["cloud"],

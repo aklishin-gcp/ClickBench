@@ -1,5 +1,6 @@
 {
     "machine":       "AMD Ryzen 9 (2021)",
+    "hardware": "cpu",
     "comment":       "AMD Ryzen 9 3950X 16-Core Processor, 64 GiB RAM, Samsung evo 970 plus 1TB",
     "time":         "2021-03-08 00:00:00",
     "tags": ["desktop", "amd"],

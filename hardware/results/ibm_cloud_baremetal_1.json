@@ -1,5 +1,6 @@
 {
     "machine":       "AMD EPYC 3.2 GHz, Micron 5100 MAX 960 GB",
+    "hardware": "cpu",
     "comment":  "2x AMD EPYC 7F72 3.2 Ghz - Total 96 Cores - IBM Cloud's Bare Metal Service - 512 GB RAM - Micron 5100 MAX 960 GB SSD",
     "time":         "2021-01-13 00:00:00",
     "tags": ["server", "ibm", "amd"],

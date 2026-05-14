@@ -1,6 +1,7 @@
 
 {
     "machine":       "Oracle Cloud ARM 4vCPU",
+    "hardware": "cpu",
     "comment":  "Oracle Cloud (free tier), Ampere Altra, 4 vCPU, 24 GiB RAM",
     "time":         "2021-07-28 00:00:00",
     "tags": ["cloud", "arm", "oracle"],

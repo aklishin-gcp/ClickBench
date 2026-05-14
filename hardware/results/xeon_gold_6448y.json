@@ -1,6 +1,7 @@
 
 {
     "machine":  "Xeon Gold 6448Y",
+    "hardware": "cpu",
     "comment":  "Xeon Gold 6448Y, 2 sockets, 32 cores/socket, 2 threads/core, 790 GB",
     "time":     "2025-09-15 05:46:59",
     "tags": ["server", "intel"],

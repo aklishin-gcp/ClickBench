@@ -1,6 +1,7 @@
 
 {
     "machine":       "AMD EPYC 9645",
+    "hardware": "cpu",
     "comment":  "AMD EPYC 9645 10 vCores, 24 GB DRAM",
     "time":         "2025-12-04 20:22:31",
     "tags": ["server", "amd"],

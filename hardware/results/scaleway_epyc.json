@@ -1,6 +1,7 @@
 
 {
     "machine":       "Scaleway GP1-XS",
+    "hardware": "cpu",
     "comment":  "Scaleway GP1-XS (AMD EPYC 7401P, 4 cores, 16 GiB RAM, NVMe)",
     "time":         "2021-11-17 00:00:00",
     "tags": ["server", "amd"],

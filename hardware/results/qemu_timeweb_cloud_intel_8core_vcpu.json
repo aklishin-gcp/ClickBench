@@ -1,6 +1,7 @@
 
 {
     "machine":       "Intel 8vCPU 3.3 GHz, Timeweb Cloud",
+    "hardware": "cpu",
     "comment":  "QEMU, 16 GB RAM, 160 GB NVMe",
     "time":         "2025-06-21 00:00:00",
     "tags": ["cloud", "intel", "qemu", "timeweb"],

@@ -1,6 +1,7 @@
 
 {
     "machine":      "AWS c8g.48xlarge (Graviton 4)",
+    "hardware": "cpu",
     "comment":      "AWS c8g.48xlarge (Graviton 4) 192 vCPU, 384 GiB RAM, EBS",
     "time":         "2024-12-11 17:06:31",
     "tags": ["cloud", "aws", "arm"],

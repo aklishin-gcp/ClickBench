@@ -3,6 +3,7 @@
     "date": "2024-04-16",
     "machine": "8GiB",
     "cluster_size": 2,
+    "hardware": "cpu",
     "comment": "Parallel replicas turned on",
     "tags": [
         "C++",

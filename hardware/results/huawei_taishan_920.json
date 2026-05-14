@@ -1,6 +1,7 @@
 
 {
     "machine":       "Huawei TaiShan",
+    "hardware": "cpu",
     "comment":      "Huawei TaiShan Kunpeng 920, 96 vCPU, 256GB RAM",
     "time":         "2022-06-18 00:00:00",
     "tags": ["server", "arm"],

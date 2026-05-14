@@ -3,6 +3,7 @@
     "date": "2022-08-10",
     "machine": "f16s v2",
     "cluster_size": 1,
+    "hardware": "cpu",
     "comment": "",
     "tags": [
         "Rust",

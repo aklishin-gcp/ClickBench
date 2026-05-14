@@ -1,6 +1,7 @@
 
 {
     "machine":       "Intel CLX 6230R",
+    "hardware": "cpu",
     "comment":  "2x Intel CLX 6230R, 384 GB RAM, P4600 1.6 TB ext4",
     "time":         "2020-11-13 00:00:00",
     "tags": ["server", "intel"],

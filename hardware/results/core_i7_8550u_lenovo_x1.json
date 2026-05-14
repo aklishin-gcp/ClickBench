@@ -1,6 +1,7 @@
 
 {
     "machine":       "Lenovo Thinkpad X1 Carbon",
+    "hardware": "cpu",
     "comment":      "Lenovo Thinkpad X1 Carbon 6th Gen i7-8550U CPU @ 1.80GHz 4 threads, 16 GiB",
     "time":         "2020-01-18 00:00:00",
     "tags": ["laptop", "intel"],

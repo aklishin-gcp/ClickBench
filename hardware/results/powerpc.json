@@ -1,6 +1,7 @@
 
 {
     "machine":       "POWER9 x_large VM",
+    "hardware": "cpu",
     "comment":  "POWER9 x_large VM (8 vCPU, pSeries, 16GiB RAM)",
     "time":         "2022-05-10 00:00:00",
     "tags": ["cloud", "powerpc"],

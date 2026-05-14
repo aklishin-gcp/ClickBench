@@ -3,6 +3,7 @@
     "date": "2025-06-07",
     "machine": "small-node, 1 node, 1 cluster",
     "cluster_size": 1,
+    "hardware": "cpu",
     "comment": "",
     "tags": [
         "C++",

@@ -1,5 +1,6 @@
 {
     "machine":       "AMD Ryzen 5 5600G with Radeon Graphics",
+    "hardware": "cpu",
     "comment":       "AMD Ryzen 5 4600U 12 vCPU, 29 GiB RAM",
     "time":          "2023-02-02 03:58:22",
     "tags": ["desktop", "amd"],

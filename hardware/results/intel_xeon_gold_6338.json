@@ -1,5 +1,6 @@
 {
     "machine":       "Intel Xeon Gold 6338, 64vCPU",
+    "hardware": "cpu",
     "comment":       "Intel Xeon Gold 6338, 64vCPU",
     "time":         "2022-10-21 00:00:00",
     "tags": ["server", "intel"],

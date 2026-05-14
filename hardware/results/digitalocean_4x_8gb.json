@@ -1,5 +1,6 @@
 {
     "machine":       "DigitalOcean General 40",
+    "hardware": "cpu",
     "comment":  "DigitalOcean, 4 CPUs, 8 GiB RAM, x86_64 32-bit, 64-bit ",
     "time":         "2022-02-06 00:00:00",
     "tags": ["cloud", "do"],

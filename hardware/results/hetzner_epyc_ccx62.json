@@ -1,5 +1,6 @@
 {
     "machine": "Hetzner CCX62",
+    "hardware": "cpu",
     "comment": "Hetzner CCX62 (AMD EPYC, 48 cores, 192 GiB RAM, NVMe)",
     "time": "2023-02-17 16:00:00",
     "tags": ["server", "hetzner", "amd"],

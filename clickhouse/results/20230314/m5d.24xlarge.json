@@ -3,6 +3,7 @@
     "date": "2023-03-14",
     "machine": "m5d.24xlarge",
     "cluster_size": 1,
+    "hardware": "cpu",
     "comment": "",
     "tags": [
         "C++",

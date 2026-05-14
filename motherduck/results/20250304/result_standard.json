@@ -3,6 +3,7 @@
     "date": "2025-03-04",
     "machine": "standard",
     "cluster_size": 1,
+    "hardware": "cpu",
     "tags": [
         "C++",
         "column-oriented",
